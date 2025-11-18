@@ -1,0 +1,248 @@
+{
+    "lunes": {
+      "nombre": "Lunes",
+      "musculos": "Pecho + Tríceps + Core",
+      "ejercicios": [
+        {
+          "nombre": "Calentamiento",
+          "series": "-",
+          "repeticiones": "5 min",
+          "tipo": "calentamiento",
+          "icono": "bx bx-run",
+          "funcion": "Activar cuerpo y articulaciones"
+        },
+        {
+          "nombre": "Lagartijas clásicas",
+          "series": 4,
+          "repeticiones": "12-15",
+          "tipo": "ejercicio",
+          "icono": "bx bx-body",
+          "funcion": "Pecho, tríceps, core"
+        },
+        {
+          "nombre": "Lagartijas inclinadas",
+          "series": 3,
+          "repeticiones": "10-12",
+          "tipo": "ejercicio",
+          "icono": "bx bx-trending-up",
+          "funcion": "Pecho inferior + resistencia"
+        },
+        {
+          "nombre": "Dips entre sillas",
+          "series": 3,
+          "repeticiones": "8-10",
+          "tipo": "ejercicio",
+          "icono": "bx bx-chair",
+          "funcion": "Tríceps y pecho"
+        },
+        {
+          "nombre": "Plank",
+          "series": 3,
+          "repeticiones": "45-60 s",
+          "tipo": "ejercicio",
+          "icono": "bx bx-time-five",
+          "funcion": "Core profundo"
+        },
+        {
+          "nombre": "Crunch abdominal",
+          "series": 3,
+          "repeticiones": "20",
+          "tipo": "ejercicio",
+          "icono": "bx bx-cycling",
+          "funcion": "Abdomen superior"
+        }
+      ]
+    },
+    "martes": {
+      "nombre": "Martes",
+      "musculos": "Espalda + Bíceps + Core",
+      "ejercicios": [
+        {
+          "nombre": "Calentamiento",
+          "series": "-",
+          "repeticiones": "5 min",
+          "tipo": "calentamiento",
+          "icono": "bx bx-run",
+          "funcion": "Activación general"
+        },
+        {
+          "nombre": "Remo invertido",
+          "series": 4,
+          "repeticiones": "8-12",
+          "tipo": "ejercicio",
+          "icono": "bx bx-transfer-alt",
+          "funcion": "Espalda + bíceps"
+        },
+        {
+          "nombre": "Superman",
+          "series": 3,
+          "repeticiones": "15",
+          "tipo": "ejercicio",
+          "icono": "bx bx-up-arrow-alt",
+          "funcion": "Zona lumbar y glúteo"
+        },
+        {
+          "nombre": "Curl con mochila",
+          "series": 3,
+          "repeticiones": "12-15",
+          "tipo": "ejercicio",
+          "icono": "bx bx-dumbbell",
+          "funcion": "Bíceps"
+        },
+        {
+          "nombre": "Hollow hold",
+          "series": 3,
+          "repeticiones": "20-30 s",
+          "tipo": "ejercicio",
+          "icono": "bx bx-time-five",
+          "funcion": "Core avanzado"
+        }
+      ]
+    },
+    "miercoles": {
+      "nombre": "Miércoles",
+      "musculos": "Pierna completa",
+      "ejercicios": [
+        {
+          "nombre": "Calentamiento",
+          "series": "-",
+          "repeticiones": "5 min",
+          "tipo": "calentamiento",
+          "icono": "bx bx-run",
+          "funcion": "Movilidad y activación"
+        },
+        {
+          "nombre": "Sentadillas",
+          "series": 4,
+          "repeticiones": "15-20",
+          "tipo": "ejercicio",
+          "icono": "bx bx-down-arrow-alt",
+          "funcion": "Fuerza y resistencia"
+        },
+        {
+          "nombre": "Zancadas",
+          "series": 3,
+          "repeticiones": "12 por pierna",
+          "tipo": "ejercicio",
+          "icono": "bx bx-walk",
+          "funcion": "Glúteos y cuadríceps"
+        },
+        {
+          "nombre": "Sentadilla isométrica",
+          "series": 3,
+          "repeticiones": "45-60 s",
+          "tipo": "ejercicio",
+          "icono": "bx bx-timer",
+          "funcion": "Resistencia de piernas"
+        },
+        {
+          "nombre": "Elevación de talones",
+          "series": 3,
+          "repeticiones": "20",
+          "tipo": "ejercicio",
+          "icono": "bx bx-up-arrow-circle",
+          "funcion": "Gemelos"
+        },
+        {
+          "nombre": "Puente de glúteo",
+          "series": 3,
+          "repeticiones": "15",
+          "tipo": "ejercicio",
+          "icono": "bx bx-transfer",
+          "funcion": "Glúteos y abdomen"
+        }
+      ]
+    },
+    "jueves": {
+      "nombre": "Jueves",
+      "musculos": "Pecho + Tríceps + Hombro",
+      "ejercicios": [
+        {
+          "nombre": "Calentamiento",
+          "series": "-",
+          "repeticiones": "5 min",
+          "tipo": "calentamiento",
+          "icono": "bx bx-run",
+          "funcion": "Activación"
+        },
+        {
+          "nombre": "Lagartijas declinadas",
+          "series": 4,
+          "repeticiones": "8-12",
+          "tipo": "ejercicio",
+          "icono": "bx bx-trending-down",
+          "funcion": "Pecho superior + hombros"
+        },
+        {
+          "nombre": "Lagartijas diamante",
+          "series": 3,
+          "repeticiones": "6-10",
+          "tipo": "ejercicio",
+          "icono": "bx bx-diamond",
+          "funcion": "Tríceps y control"
+        },
+        {
+          "nombre": "Pike push-ups",
+          "series": 3,
+          "repeticiones": "8",
+          "tipo": "ejercicio",
+          "icono": "bx bx-up-arrow-alt",
+          "funcion": "Fuerza de hombro"
+        },
+        {
+          "nombre": "Fondos en sillas",
+          "series": 3,
+          "repeticiones": "10",
+          "tipo": "ejercicio",
+          "icono": "bx bx-chair",
+          "funcion": "Tríceps y pecho"
+        }
+      ]
+    },
+    "viernes": {
+      "nombre": "Viernes",
+      "musculos": "Espalda + Bíceps + Core",
+      "ejercicios": [
+        {
+          "nombre": "Calentamiento",
+          "series": "-",
+          "repeticiones": "5 min",
+          "tipo": "calentamiento",
+          "icono": "bx bx-run",
+          "funcion": "Activación"
+        },
+        {
+          "nombre": "Remo invertido amplio",
+          "series": 4,
+          "repeticiones": "8-10",
+          "tipo": "ejercicio",
+          "icono": "bx bx-resize-horizontal",
+          "funcion": "Espalda alta"
+        },
+        {
+          "nombre": "Dominada negativa",
+          "series": 3,
+          "repeticiones": "5 (lentas)",
+          "tipo": "ejercicio",
+          "icono": "bx bx-down-arrow-circle",
+          "funcion": "Construye fuerza para dominadas"
+        },
+        {
+          "nombre": "Plank con piernas",
+          "series": 3,
+          "repeticiones": "30-45 s",
+          "tipo": "ejercicio",
+          "icono": "bx bx-leg",
+          "funcion": "Core y glúteos"
+        },
+        {
+          "nombre": "Russian twists",
+          "series": 3,
+          "repeticiones": "20",
+          "tipo": "ejercicio",
+          "icono": "bx bx-transfer",
+          "funcion": "Core oblicuos"
+        }
+      ]
+    }
+  }

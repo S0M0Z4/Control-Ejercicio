@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Ejercicio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+        <link rel="icon" type="image/png" sizes="16x16" href="assets/ejercicio.png">
+
+</head>
+<body>
+    <div class="rutina-container">
+        <div class="rutina-header">
+            <button class="back-button" id="backButton">
+                <i class='bx bx-arrow-back'></i> Volver
+            </button>
+            <h1>Detalles del Ejercicio</h1>
+            <div></div>
+        </div>
+        
+        <div class="exercise-detail" id="exerciseDetail">
+            <div class="exercise-detail-header">
+                <div class="exercise-detail-icon" id="exerciseDetailIcon">
+                    <i class='bx bx-body'></i>
+                </div>
+                <div>
+                    <h2 id="exerciseDetailName">Nombre del Ejercicio</h2>
+                    <div class="exercise-specs" id="exerciseDetailSpecs">
+                        <!-- Se llenará dinámicamente -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="exercise-detail-content" id="exerciseDetailContent">
+                <div class="exercise-image" id="exerciseImage">
+                    <!-- Imagen se cargará dinámicamente -->
+                </div>
+                
+                <div class="exercise-detail-section">
+                    <h3><i class='bx bx-info-circle'></i> Descripción</h3>
+                    <p id="exerciseDescription">Cargando descripción...</p>
+                </div>
+                
+                <div class="exercise-detail-section">
+                    <h3><i class='bx bx-check-shield'></i> Recomendaciones</h3>
+                    <p id="exerciseRecommendations">Cargando recomendaciones...</p>
+                </div>
+                
+                <div class="exercise-detail-section">
+                    <h3><i class='bx bx-target-lock'></i> Músculos Trabajados</h3>
+                    <p id="exerciseMuscles">Cargando información de músculos...</p>
+                </div>
+                <!-- La sección de función se agregará dinámicamente -->
+            </div>
+            
+            <div class="exercise-actions">
+                <button class="btn btn-secondary" id="editDetailsBtn">
+                    <i class='bx bx-edit'></i> Editar Detalles
+                </button>
+            </div>
+        </div>
+        
+        <!-- Formulario de edición -->
+        <div class="edit-form" id="editForm" style="display: none;">
+            <h3>Editar Ejercicio</h3>
+            <div class="form-group">
+                <label for="editName">Nombre del ejercicio</label>
+                <input type="text" id="editName">
+            </div>
+            <div class="form-group">
+                <label for="editDescription">Descripción</label>
+                <textarea id="editDescription"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="editRecommendations">Recomendaciones</label>
+                <textarea id="editRecommendations"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="editMuscles">Músculos trabajados</label>
+                <input type="text" id="editMuscles">
+            </div>
+            <div class="form-group">
+                <label for="editFuncion">Función principal</label>
+                <input type="text" id="editFuncion">
+            </div>
+            <div class="form-group">
+                <label for="editImage">URL de la imagen</label>
+                <input type="text" id="editImage">
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-secondary" id="cancelEditBtn">Cancelar</button>
+                <button class="btn btn-primary" id="saveEditBtn">Guardar Cambios</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="ejercicio.js"></script>
+</body>
+</html>

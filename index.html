@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Rutina de Ejercicio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/ejercicio.png">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1><i class='bx bx-dumbbell'></i> Mi Rutina Fit</h1>
+            <p>Tu guía diaria de ejercicios</p>
+        </header>
+        
+        <main class="days-grid">
+            <div class="day-card" data-dia="lunes">
+                <div class="day-icon">
+                    <i class='bx bx-chevrons-up'></i>
+                </div>
+                <div class="exercise-guides">
+                    <div class="exercise-icon"><i class='bx bx-body'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-target-lock'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-cube'></i></div>
+                </div>
+                <h2 class="day-name">Lunes</h2>
+            </div>
+            
+            <div class="day-card" data-dia="martes">
+                <div class="day-icon">
+                    <i class='bx bx-chevrons-left'></i>
+                </div>
+                <div class="exercise-guides">
+                    <div class="exercise-icon"><i class='bx bx-body'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-dumbbell'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-cube'></i></div>
+                </div>
+                <h2 class="day-name">Martes</h2>
+            </div>
+            
+            <div class="day-card" data-dia="miercoles">
+                <div class="day-icon">
+                    <i class='bx bx-run'></i>
+                </div>
+                <div class="exercise-guides">
+                    <div class="exercise-icon"><i class='bx bx-body'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-walk'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-timer'></i></div>
+                </div>
+                <h2 class="day-name">Miércoles</h2>
+            </div>
+            
+            <div class="day-card" data-dia="jueves">
+                <div class="day-icon">
+                    <i class='bx bx-chevrons-up'></i>
+                </div>
+                <div class="exercise-guides">
+                    <div class="exercise-icon"><i class='bx bx-body'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-target-lock'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-up-arrow-alt'></i></div>
+                </div>
+                <h2 class="day-name">Jueves</h2>
+            </div>
+            
+            <div class="day-card" data-dia="viernes">
+                <div class="day-icon">
+                    <i class='bx bx-chevrons-left'></i>
+                </div>
+                <div class="exercise-guides">
+                    <div class="exercise-icon"><i class='bx bx-body'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-dumbbell'></i></div>
+                    <div class="exercise-icon"><i class='bx bx-cube'></i></div>
+                </div>
+                <h2 class="day-name">Viernes</h2>
+            </div>
+        </main>
+        
+       <footer class="app-footer">
+    <div class="app-footer-content">
+        <div class="footer-info">
+            <p>&copy; 2024 Mi Rutina Fit. Todos los derechos reservados.</p>
+            <div class="version-badge">Versión 1.0 - Version Alfa</div>
+        </div>
+        <div class="footer-icons">
+            <i class='bx bxl-instagram'></i>
+            <i class='bx bxl-facebook-circle'></i>
+            <i class='bx bxl-tiktok'></i>
+        </div>
+    </div>
+</footer>
+    </div>
+    
+    <!-- Overlay para cuenta regresiva -->
+    <div class="countdown-overlay" id="countdownOverlay">
+        <div class="countdown-circle">
+            <div class="countdown-number" id="countdownNumber">3</div>
+        </div>
+        <p class="countdown-message">¡Prepárate!</p>
+    </div>
+    
+    <script src="js/sounds.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutina del Día</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x16" href="../assets/ejercicio.png">
+
+</head>
+<body>
+    <div class="rutina-container">
+        <div class="rutina-header">
+            <button class="back-button" id="backButton">
+                <i class='bx bx-arrow-back'></i> Volver
+            </button>
+            <div>
+                <h1 id="diaNombre"></h1>
+                <p id="musculosTrabajados"></p>
+            </div>
+            <div></div>
+        </div>
+        
+        <div class="exercise-list" id="exerciseList">
+            <!-- Los ejercicios se cargarán dinámicamente -->
+        </div>
+        
+        <div class="exercise-active" id="exerciseActive" style="display: none;">
+            <div class="exercise-active-icon" id="exerciseActiveIcon">
+                <i class='bx bx-body'></i>
+            </div>
+            <h2 class="exercise-active-name" id="exerciseActiveName">Ejercicio</h2>
+            <div class="exercise-active-specs" id="exerciseActiveSpecs">
+                Series: 0 | Reps: 0
+            </div>
+            <div class="exercise-timer" id="exerciseTimer"></div>
+            <div class="exercise-controls">
+                <button class="btn btn-primary" id="completeExerciseBtn">
+                    <i class='bx bx-check'></i> Finalizar
+                </button>
+            </div>
+        </div>
+
+        <!-- Overlay para descanso -->
+        <div class="timer-overlay" id="restOverlay" style="display: none;">
+            <div class="timer-circle">
+                <div class="timer-progress"></div>
+                <div class="timer-display" id="restTimer">60</div>
+            </div>
+            <div class="timer-message" id="restMessage">Descanso</div>
+            <button class="btn btn-secondary" id="skipRestBtn">
+                <i class='bx bx-skip-next'></i> Saltar Descanso
+            </button>
+        </div>
+        
+        <button class="btn btn-primary start-routine-btn" id="startRoutineBtn">
+            <i class='bx bx-play-circle'></i> Iniciar Ejercicios
+        </button>
+        
+        <div class="completion-message" id="completionMessage" style="display: none;">
+            <h2>¡Felicidades!</h2>
+            <p>Has completado toda tu rutina de hoy. ¡Eres increíble!</p>
+            <button class="btn btn-primary" id="backToHomeBtn">
+                <i class='bx bx-home'></i> Volver al Inicio
+            </button>
+        </div>
+    </div>
+    
+    <div class="countdown-overlay" id="countdownOverlay">
+        <div class="countdown-circle">
+            <div class="countdown-number" id="countdownNumber">3</div>
+        </div>
+        <p class="countdown-message">¡Prepárate!</p>
+    </div>    
+    <script src="../js/sounds.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="rutina.js"></script>
+</body>
+</html>
